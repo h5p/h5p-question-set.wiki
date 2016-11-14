@@ -2,7 +2,7 @@
 
 ## Basic functionality 
 
-It is advisable to create at least three or four questions to before running the tests
+Create at least three or four questions to before running the tests
 
 Test Case Description | Acceptance Criteria | Results | Comments
 --------------------- | --------------------| --------| --------
@@ -13,7 +13,7 @@ Set pass percentage a number other than 50 and test failing and passing | Feedba
 Check that questions types can be reordered | New order shown after saving | 
 
 
-It is advised to create the following content types before doing the next tests:
+Create the following content types before doing the next tests:
 
 - Multiple Choice
 - Drag Text
