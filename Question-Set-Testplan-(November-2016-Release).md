@@ -31,10 +31,6 @@ Enable "Show Solution" for at least one subcontent type, Override "Show Solution
 Disable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for all questions
 Enable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for none of the questions
 
-# Text Overrides 
-
-TODO
-
 ## Subcontent Type Integration 
 
 Pass all regression tests for all possible subcontent types:
