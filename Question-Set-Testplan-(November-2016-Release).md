@@ -6,11 +6,11 @@ Create at least three or four questions to before running the tests
 
 Test Case Description | Acceptance Criteria | Results | Comments
 --------------------- | --------------------| --------| --------
-Create Question Set with a Quiz Introduction with all fields filled in and a background image | Text and the image are shown
-Add a background image | background image is shown
-Change the progress indicator to the 'Textual' style | Progress should be displayed as text on the bottom of Question Set
-Set pass percentage a number other than 50 and test failing and passing | Feedback on the final page should be correct
-Check that questions types can be reordered | New order shown after saving | 
+Create Question Set with a Quiz Introduction with all fields filled in and a background image | Text and the image are shown | Pass |
+Add a background image | background image is shown | Pass
+Change the progress indicator to the 'Textual' style | Progress should be displayed as text on the bottom of Question Set | Pass
+Set pass percentage a number other than 50 and test failing and passing | Feedback on the final page should be correct | Pass
+Check that questions types can be reordered | New order shown after saving | Pass |
 
 
 Create the following content types before doing the next tests:
