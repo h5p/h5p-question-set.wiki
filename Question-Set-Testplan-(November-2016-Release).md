@@ -26,10 +26,10 @@ Create the following content types before doing the next tests:
 
 Test Case Description | Acceptance Criteria | Results | Comments
 --------------------- | --------------------| --------| --------
-Disable "Show Solution" for at least one subcontent type, Override Override "Show Solution" on Question Set to "Enable"| "Show Solution" shown for all questions
-Enable "Show Solution" for at least one subcontent type, Override "Show Solution" on Question Set to "Disable" | "Show Solution" shown for none of the questions
-Disable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for all questions
-Enable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for none of the questions
+Disable "Show Solution" for at least one subcontent type, Override Override "Show Solution" on Question Set to "Enable"| "Show Solution" shown for all questions | Pass |
+Enable "Show Solution" for at least one subcontent type, Override "Show Solution" on Question Set to "Disable" | "Show Solution" shown for none of the questions | Pass |
+Disable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for all questions | Pass |
+Enable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for none of the questions | Pass |
 
 ## Subcontent Type Integration 
 
