@@ -44,9 +44,9 @@ Enable "Retry" for at least one subcontent type, Override Override "Retry" on Qu
 
 Test Case Description | Acceptance Criteria | Results | Comments
 --------------------- | --------------------| --------| --------
-Enable _Randomize questions_ | Questions are presented in a different order each time. |
-Complete a Question Set, and press "Retry". | The Question order should be different then the first time. |
-Set question pool size to 2 | See that only two questions are shown. The questions should be different each time you refresh the page, and on "Retry".
+Enable _Randomize questions_ | Questions are presented in a different order each time. | Pass |
+Complete a Question Set, and press "Retry". | The Question order should be different then the first time. | FAIL | Randomization works, but Mark the Words doesn't get state reset.
+Set question pool size to 2 | See that only two questions are shown. The questions should be different each time you refresh the page, and on "Retry". | Pass |
 
 ## ~~Subcontent Type Integration~~
 ~~Pass all regression tests for all possible subcontent types:~~
