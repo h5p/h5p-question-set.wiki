@@ -28,8 +28,8 @@ Ensure that each content type works as expected with both correct answer, and in
 
 Test Case Description | Acceptance Criteria | Results | Comments
 --------------------- | --------------------| --------| --------
-Answer questions for all content types **correctly** | Scoring indicates 100% |
-Answer questions for all content types **incorrectly** | Scoring indicates 0% | 
+Answer questions for all content types **correctly** | Scoring indicates 100% | Pass |
+Answer questions for all content types **incorrectly** | Scoring indicates 0% | Pass |
 
 ## Advanced Functionality
 
@@ -42,7 +42,11 @@ Enable "Retry" for at least one subcontent type, Override Override "Retry" on Qu
 
 ## Randomization
 
-
+Test Case Description | Acceptance Criteria | Results | Comments
+--------------------- | --------------------| --------| --------
+Enable _Randomize questions_ | Questions are presented in a different order each time. |
+Complete a Question Set, and press "Retry". | The Question order should be different then the first time. |
+Set question pool size to 2 | See that only two questions are shown. The questions should be different each time you refresh the page, and on "Retry".
 
 ## ~~Subcontent Type Integration~~
 ~~Pass all regression tests for all possible subcontent types:~~
