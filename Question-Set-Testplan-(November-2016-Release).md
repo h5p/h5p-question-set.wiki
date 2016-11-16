@@ -22,6 +22,15 @@ Create the following content types before doing the next tests:
 - Fill in the Blanks
 - True/False
 
+## Happy path
+
+Ensure that each content type works as expected with both correct answer, and incorrect answer
+
+Test Case Description | Acceptance Criteria | Results | Comments
+--------------------- | --------------------| --------| --------
+Answer questions for all content types **correctly** | Scoring indicates 100% |
+Answer questions for all content types **incorrectly** | Scoring indicates 0% | 
+
 ## Advanced Functionality
 
 Test Case Description | Acceptance Criteria | Results | Comments
@@ -31,9 +40,12 @@ Enable "Show Solution" for at least one subcontent type, Override "Show Solution
 Disable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for all questions | Pass |
 Enable "Retry" for at least one subcontent type, Override Override "Retry" on Question Set to "Retry"| "Retry" shown for none of the questions | Pass |
 
-## Subcontent Type Integration 
+## Randomization
 
-Pass all regression tests for all possible subcontent types:
+
+
+## ~~Subcontent Type Integration~~
+~~Pass all regression tests for all possible subcontent types:~~
 
 Regression Test| Results | Comments
 ---------------| --------| --------
